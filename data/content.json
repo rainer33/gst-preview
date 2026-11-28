@@ -1,0 +1,1081 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-28T10:35:47.818Z",
+  "settings": {
+    "name": "Galilee School of Theology",
+    "shortName": "GST",
+    "tagline": "Faith, Seeking, Understanding",
+    "address": "255 S. Hill St, #401, Los Angeles, CA 90012",
+    "phone": "(213) 746-1004",
+    "email": "idlseminary@gmail.com",
+    "logo": "assets/logo.png"
+  },
+  "home": {
+    "eyebrow": "GALILEE SCHOOL OF THEOLOGY",
+    "title": "Meet the Galilean Jesus.",
+    "subtitle": "Faith, Seeking, Understanding",
+    "intro": "Galilee School of Theology is owned and operated by Jesus Academy, a not-for-profit religious organization incorporated in Los Angeles in 2003. The school was established in 2006 and offers graduate theological study.",
+    "hero": "assets/hero.jpg",
+    "buttonLabel": "Explore our programs",
+    "buttonPage": "academics/program"
+  },
+  "notices": [
+    {
+      "id": "news-1",
+      "title": "Come to Jesus [주님께 오셔요]",
+      "date": "2021-12-26",
+      "body": "전도하다 보면, “가면 뭘 줘요? 한다. 대답이 궁할 때가 많다.\n\n기독교가 마치,\n\n예수라는 이름의 신께 무한-허망한 기대로 다가서는 욕망의 전차들의 기지처럼 느껴질 때,\n\n복음서의 예수가 사람들에게 준 걸 간단히 압축-노래로 만들 순 없을까 고민하면서 … 탄생한 작은 토막.\n\n천현순 선생이 곡을 붙였습니다. 다듬고 ,다듬어 너무 힘들지도 너무 매끄럽지도 않게 … 수고 많았어요.\n\n예수 믿은 사람이면 누구든 불러도 좋을 제목으로 제목 수정\n\n그러나 여기서 주님이 Jesus라는 걸 잊을 이들이 있을 것같아 영어 제목을 붙였습니다. Come to Jesus!\n\nCome2Jesus-1Download",
+      "category": "News",
+      "visible": true,
+      "source": "https://gstla.com/come-to-jesus-%ec%a3%bc%eb%8b%98%ea%bb%98-%ec%98%a4%ec%85%94%ec%9a%94/"
+    },
+    {
+      "id": "news-2",
+      "title": "온라인 신학교육, 희망 있더라",
+      "date": "2021-12-26",
+      "body": "놀라운 보고가 있네요. 미국에서, 목회자가 잡지 하나만 구독할 경우, Christian Century를 서슴치 않고 권합니다.\n\n그 잡지 3.20일자에 <온라인 신학교육, 탁월한 배움의 기회>라는 편지, 그리고 장로교단 지도자들, <신학교육의 심각성. 인식부족>이라는 편지도 들어 있습니다.\n\n지금은 안개 속에 희미하게 보이지만, 쫌 있어, 안개 걷히면,\n\n갈릴리의 소명이 온천하게 드러나게 될 겁니다. 아멘.\n\nducation-churchDownload",
+      "category": "News",
+      "visible": true,
+      "source": "https://gstla.com/%ec%98%a8%eb%9d%bc%ec%9d%b8-%ec%8b%a0%ed%95%99%ea%b5%90%ec%9c%a1-%ed%9d%ac%eb%a7%9d-%ec%9e%88%eb%8d%94%eb%9d%bc/"
+    },
+    {
+      "id": "news-3",
+      "title": "2013년, 봄, 부활절을 맞아,",
+      "date": "2021-12-26",
+      "body": "갈릴리신학대학원 Interactive Distance Learning [원격학습] 과정의 모든 과목들을\n\n처음 2~3과목을, 강의-요목과 함께, 개방합니다.\n\n자유롭게 청강하시고, 계속 공부-학점 이수를 희망하는 이들은\n\n다음 요령을 따르면 됩니다.\n\n1. 정식으로 등록한 학생들은,\n\n2. 해당 교무처 혹은 [email protected]으로, <온라인 과목 수강-신청> 양식을 제출, 승인을 받으면,\n\n<온라인 상의 강좌>보다는 훨씬 고화질의 동영상 강좌 파일을 교부받게 됩니다.\n\n3. 교부받은 동영상 강좌는, 4개월 시한, 듣고-공부-과제물을 [email protected]로 제출, 학점을 취득하게 됩니다",
+      "category": "News",
+      "visible": true,
+      "source": "https://gstla.com/2013%eb%85%84-%eb%b4%84-%eb%b6%80%ed%99%9c%ec%a0%88%ec%9d%84-%eb%a7%9e%ec%95%84/"
+    },
+    {
+      "id": "news-4",
+      "title": "2018 Class _ Commencement Service",
+      "date": "2018-06-16",
+      "body": "on June 18, 2018\n\nat the School Chapel We praised the Galilean Jesus and celebrated the 2018 class graduation!",
+      "category": "News",
+      "visible": true,
+      "source": "https://gstla.com/2018-class-_-commencement-service/"
+    },
+    {
+      "id": "news-5",
+      "title": "요한복음_토요강좌 주교재",
+      "date": "2017-09-10",
+      "body": "꼭 각자 프린트해 오셔요. 토요일 9시부터 강의 시작임다.\n\n특히 <성경-해방> 에 집중합니다.\n\ngst예수해방10__\n\ngst성경해방6.12__",
+      "category": "News",
+      "visible": true,
+      "source": "https://gstla.com/%ec%9a%94%ed%95%9c%eb%b3%b5%ec%9d%8c_%ed%86%a0%ec%9a%94%ea%b0%95%ec%a2%8c-%ec%a3%bc%ea%b5%90%ec%9e%ac/"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-1",
+      "term": "Fall Quarter 2026",
+      "title": "Student Registration and Orientation",
+      "dateLabel": "Aug. 17-21",
+      "date": "2026-08-17",
+      "endDate": "2026-08-21",
+      "visible": true
+    },
+    {
+      "id": "event-2",
+      "term": "Fall Quarter 2026",
+      "title": "New Student Orientation",
+      "dateLabel": "Aug. 24",
+      "date": "2026-08-24",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-3",
+      "term": "Fall Quarter 2026",
+      "title": "First day of classes of the Fall Quarter",
+      "dateLabel": "Sep. 1",
+      "date": "2026-09-01",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-4",
+      "term": "Fall Quarter 2026",
+      "title": "Labor Day – Academic Holiday",
+      "dateLabel": "Sep. 7",
+      "date": "2026-09-07",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-5",
+      "term": "Fall Quarter 2026",
+      "title": "Last day to add class or register late",
+      "dateLabel": "Sep. 11",
+      "date": "2026-09-11",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-6",
+      "term": "Fall Quarter 2026",
+      "title": "Last day to drop classes",
+      "dateLabel": "Sep. 25",
+      "date": "2026-09-25",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-7",
+      "term": "Fall Quarter 2026",
+      "title": "Columbus Day – Academic Holiday",
+      "dateLabel": "Oct. 12",
+      "date": "2026-10-12",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-8",
+      "term": "Fall Quarter 2026",
+      "title": "Last day to withdraw classes with a passing grade “WP”",
+      "dateLabel": "Oct. 16",
+      "date": "2026-10-16",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-9",
+      "term": "Fall Quarter 2026",
+      "title": "Final examination",
+      "dateLabel": "Nov. 9-13",
+      "date": "2026-11-09",
+      "endDate": "2026-11-13",
+      "visible": true
+    },
+    {
+      "id": "event-10",
+      "term": "Fall Quarter 2026",
+      "title": "Student Registration for Winter Quarter 2027",
+      "dateLabel": "Nov. 9-13",
+      "date": "2026-11-09",
+      "endDate": "2026-11-13",
+      "visible": true
+    },
+    {
+      "id": "event-11",
+      "term": "Fall Quarter 2026",
+      "title": "Veteran’s Day – Academic Holiday",
+      "dateLabel": "Nov. 11",
+      "date": "2026-11-11",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-12",
+      "term": "Fall Quarter 2026",
+      "title": "Last day of Classes of the Fall Quarter",
+      "dateLabel": "Nov. 13",
+      "date": "2026-11-13",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-13",
+      "term": "Fall Quarter 2026",
+      "title": "End of Quarter",
+      "dateLabel": "Nov. 13",
+      "date": "2026-11-13",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-14",
+      "term": "Fall Quarter 2026",
+      "title": "Thanksgiving Vacation – Academic Holiday",
+      "dateLabel": "Nov. 23-26",
+      "date": "2026-11-23",
+      "endDate": "2026-11-26",
+      "visible": true
+    },
+    {
+      "id": "event-15",
+      "term": "Winter Quarter 2027",
+      "title": "Student Registration and Orientation",
+      "dateLabel": "Nov. 2 – Nov. 6",
+      "date": "2026-11-02",
+      "endDate": "2026-11-06",
+      "visible": true
+    },
+    {
+      "id": "event-16",
+      "term": "Winter Quarter 2027",
+      "title": "New Student Orientation",
+      "dateLabel": "Nov. 16",
+      "date": "2026-11-16",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-17",
+      "term": "Winter Quarter 2027",
+      "title": "First day of classes of the Winter Quarter",
+      "dateLabel": "Dec. 1",
+      "date": "2026-12-01",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-18",
+      "term": "Winter Quarter 2027",
+      "title": "Last day to add class or register late",
+      "dateLabel": "Dec. 11",
+      "date": "2026-12-11",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-19",
+      "term": "Winter Quarter 2027",
+      "title": "Christmas Vacation & New Year – Academic Holiday",
+      "dateLabel": "Dec. 21-Jan. 2, 2027",
+      "date": "2026-12-21",
+      "endDate": "2027-01-02",
+      "visible": true
+    },
+    {
+      "id": "event-20",
+      "term": "Winter Quarter 2027",
+      "title": "Last day to drop classes",
+      "dateLabel": "Jan. 15",
+      "date": "2027-01-15",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-21",
+      "term": "Winter Quarter 2027",
+      "title": "Martin Luther King Jr. Day- Academic Holiday",
+      "dateLabel": "Jan. 18",
+      "date": "2027-01-18",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-22",
+      "term": "Winter Quarter 2027",
+      "title": "Last day to withdraw classes with a passing grade “WP”",
+      "dateLabel": "Jan. 22",
+      "date": "2027-01-22",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-23",
+      "term": "Winter Quarter 2027",
+      "title": "President’s Day – Academic Holiday",
+      "dateLabel": "Feb. 15",
+      "date": "2027-02-15",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-24",
+      "term": "Winter Quarter 2027",
+      "title": "Final examination",
+      "dateLabel": "Feb. 16-19",
+      "date": "2027-02-16",
+      "endDate": "2027-02-19",
+      "visible": true
+    },
+    {
+      "id": "event-25",
+      "term": "Winter Quarter 2027",
+      "title": "Last day of classes of the Winter Quarter",
+      "dateLabel": "Feb. 19",
+      "date": "2027-02-19",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-26",
+      "term": "Winter Quarter 2027",
+      "title": "End of Quarter",
+      "dateLabel": "Feb. 19",
+      "date": "2027-02-19",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-27",
+      "term": "Winter Quarter 2027",
+      "title": "Student Registration for Spring Quarter 2027",
+      "dateLabel": "Feb. 16-19",
+      "date": "2027-02-16",
+      "endDate": "2027-02-19",
+      "visible": true
+    },
+    {
+      "id": "event-28",
+      "term": "Spring Quarter 2027",
+      "title": "Student registration and orientation",
+      "dateLabel": "Feb. 16 – 19",
+      "date": "2027-02-16",
+      "endDate": "2027-02-19",
+      "visible": true
+    },
+    {
+      "id": "event-29",
+      "term": "Spring Quarter 2027",
+      "title": "New Student Orientation",
+      "dateLabel": "Feb. 23",
+      "date": "2027-02-23",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-30",
+      "term": "Spring Quarter 2027",
+      "title": "First day of classes of the Spring Quarter",
+      "dateLabel": "March 2",
+      "date": "2027-03-02",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-31",
+      "term": "Spring Quarter 2027",
+      "title": "Last day to add class or register late",
+      "dateLabel": "March 12",
+      "date": "2027-03-12",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-32",
+      "term": "Spring Quarter 2027",
+      "title": "Easter Vacation – Academic Holiday",
+      "dateLabel": "March 22-29",
+      "date": "2027-03-22",
+      "endDate": "2027-03-29",
+      "visible": true
+    },
+    {
+      "id": "event-33",
+      "term": "Spring Quarter 2027",
+      "title": "Last day to drop classes",
+      "dateLabel": "Mar. 29",
+      "date": "2027-03-29",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-34",
+      "term": "Spring Quarter 2027",
+      "title": "Last day to withdraw classes with a passing grade “WP”",
+      "dateLabel": "April 23",
+      "date": "2027-04-23",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-35",
+      "term": "Spring Quarter 2027",
+      "title": "Final examination",
+      "dateLabel": "May 10-14",
+      "date": "2027-05-10",
+      "endDate": "2027-05-14",
+      "visible": true
+    },
+    {
+      "id": "event-36",
+      "term": "Spring Quarter 2027",
+      "title": "Student Registration for Summer Quarter 2027",
+      "dateLabel": "May 10-14",
+      "date": "2027-05-10",
+      "endDate": "2027-05-14",
+      "visible": true
+    },
+    {
+      "id": "event-37",
+      "term": "Spring Quarter 2027",
+      "title": "Last day of classes of the Spring Quarter",
+      "dateLabel": "May 14",
+      "date": "2027-05-14",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-38",
+      "term": "Spring Quarter 2027",
+      "title": "End of Quarter",
+      "dateLabel": "May 14",
+      "date": "2027-05-14",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-39",
+      "term": "Spring Quarter 2027",
+      "title": "Graduation Day",
+      "dateLabel": "June 5",
+      "date": "2027-06-05",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-40",
+      "term": "Spring Quarter 2027",
+      "title": "Student Registration for Summer Quarter 2027",
+      "dateLabel": "May. 10 – 14",
+      "date": "2027-05-10",
+      "endDate": "2027-05-14",
+      "visible": true
+    },
+    {
+      "id": "event-41",
+      "term": "Summer Quarter 2027",
+      "title": "Student registration and orientation",
+      "dateLabel": "May 10-14",
+      "date": "2027-05-10",
+      "endDate": "2027-05-14",
+      "visible": true
+    },
+    {
+      "id": "event-42",
+      "term": "Summer Quarter 2027",
+      "title": "New Student Orientation",
+      "dateLabel": "May 25",
+      "date": "2027-05-25",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-43",
+      "term": "Summer Quarter 2027",
+      "title": "First day of classes of the Summer Quarter",
+      "dateLabel": "Jun. 1",
+      "date": "2027-06-01",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-44",
+      "term": "Summer Quarter 2027",
+      "title": "Last day to add class or register late",
+      "dateLabel": "June 11",
+      "date": "2027-06-11",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-45",
+      "term": "Summer Quarter 2027",
+      "title": "Independence Day” day off – Academic Holiday",
+      "dateLabel": "July 5",
+      "date": "2027-07-05",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-46",
+      "term": "Summer Quarter 2027",
+      "title": "Last day to drop classes",
+      "dateLabel": "July 9",
+      "date": "2027-07-09",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-47",
+      "term": "Summer Quarter 2027",
+      "title": "Last day to withdraw classes with a passing grade “WP”",
+      "dateLabel": "July 16",
+      "date": "2027-07-16",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-48",
+      "term": "Summer Quarter 2027",
+      "title": "Final examination",
+      "dateLabel": "Aug. 2-6",
+      "date": "2027-08-02",
+      "endDate": "2027-08-06",
+      "visible": true
+    },
+    {
+      "id": "event-49",
+      "term": "Summer Quarter 2027",
+      "title": "Last day of classes of the Summer Quarter",
+      "dateLabel": "Aug. 6",
+      "date": "2027-08-06",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-50",
+      "term": "Summer Quarter 2027",
+      "title": "End of Quarter",
+      "dateLabel": "Aug. 6",
+      "date": "2027-08-06",
+      "endDate": "",
+      "visible": true
+    },
+    {
+      "id": "event-51",
+      "term": "Summer Quarter 2027",
+      "title": "Student Registration for Fall Quarter 2027",
+      "dateLabel": "Aug. 16-20",
+      "date": "2027-08-16",
+      "endDate": "2027-08-20",
+      "visible": true
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-1",
+      "term": "Fall Quarter 2026",
+      "day": "Tue",
+      "time": "6:30 PM – 10:00 PM",
+      "title": "HT341 Providential History",
+      "instructor": "Prof. Daniel Strand",
+      "room": "414",
+      "visible": true
+    },
+    {
+      "id": "course-2",
+      "term": "Fall Quarter 2026",
+      "day": "Tue",
+      "time": "6:30 PM – 10:00 PM",
+      "title": "PC347 Angels In Our Midst",
+      "instructor": "Prof. Daniella Masterson",
+      "room": "422",
+      "visible": true
+    },
+    {
+      "id": "course-3",
+      "term": "Fall Quarter 2026",
+      "day": "Thu",
+      "time": "6:30 PM – 10:00 PM",
+      "title": "PC500 Christian Apologetics in the Modern Intellectual Era",
+      "instructor": "Prof. Kwiho Park",
+      "room": "414",
+      "visible": true
+    },
+    {
+      "id": "course-4",
+      "term": "Fall Quarter 2026",
+      "day": "Fri",
+      "time": "6:30 PM – 10:00 PM",
+      "title": "HT 500 Workshop for Master’s Thesis",
+      "instructor": "Prof. Jeremy Hong",
+      "room": "Online",
+      "visible": true
+    },
+    {
+      "id": "course-5",
+      "term": "Fall Quarter 2026",
+      "day": "Sat",
+      "time": "9:00 AM – 1:00 PM",
+      "title": "BE472 The Gospel of Mark",
+      "instructor": "Prof. Jae Y. Kim",
+      "room": "414",
+      "visible": true
+    },
+    {
+      "id": "course-6",
+      "term": "Fall Quarter 2026",
+      "day": "Sun",
+      "time": "9:00 AM – 1:00 PM",
+      "title": "PC 308 Internship",
+      "instructor": "Director",
+      "room": "Local Church",
+      "visible": true
+    }
+  ],
+  "people": [
+    {
+      "id": "person-1",
+      "name": "Chul Chul",
+      "group": "Theology Program Faculty",
+      "role": "Professor of Christian Education / Ph.D., Claremont School of Theology, KMC pastor",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-2",
+      "name": "Sang Tae Hong",
+      "group": "Theology Program Faculty",
+      "role": "Professor of Christian History / Ph.D., Claremont Graduate University, KPC pastor",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-3",
+      "name": "Jeremy J Hong",
+      "group": "Theology Program Faculty",
+      "role": "Professor of Systematic Theology and Ministry / Ph.D., Emory University, UJC pastor",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-4",
+      "name": "Jae Yul Kim",
+      "group": "Theology Program Faculty",
+      "role": "Professor of Spirituality / STM, San Francisco Theological Seminary, in D.Min., Fuller Theological Seminary, PCUSA pastor",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-5",
+      "name": "Sang Eui Kim",
+      "group": "Theology Program Faculty",
+      "role": "Professor of Philosophy and Theology / Ph.D., University of Pittsburgh, PCUSA pastor",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-6",
+      "name": "Cynthia Ethusian Exum",
+      "group": "Theology Program Faculty",
+      "role": "Professor of New Testament",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-7",
+      "name": "David Sang Chan Han",
+      "group": "Theology Program Faculty",
+      "role": "Professor of Systematic Theology",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-8",
+      "name": "Sung Kwan Hong",
+      "group": "Theology Program Faculty",
+      "role": "Professor of Missiology",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-9",
+      "name": "Paul Jin Seok Lee",
+      "group": "Theology Program Faculty",
+      "role": "Professor of Ministry",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-10",
+      "name": "Samuel Song",
+      "group": "Theology Program Faculty",
+      "role": "Professor of Practical Theology",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-11",
+      "name": "Soo Song Oh",
+      "group": "Theology Program Faculty",
+      "role": "Professor of Biblical Theology",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-12",
+      "name": "In Chul Han",
+      "group": "Adjunct Faculty",
+      "role": "Professor of Theology / Ph.D., Drew University, KMC pastor",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-13",
+      "name": "Joon W Kim",
+      "group": "Adjunct Faculty",
+      "role": "Professor of Christian Ecology / Ph.D., Drew University, KMC pastor",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-14",
+      "name": "Junghee Kim",
+      "group": "Adjunct Faculty",
+      "role": "Professor of Chinese Classics",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-15",
+      "name": "Young C Kim",
+      "group": "Adjunct Faculty",
+      "role": "Professor of Social Ethics",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-16",
+      "name": "Yeon Hee Yoo",
+      "group": "Adjunct Faculty",
+      "role": "Professor of Hebrew Bible Studies",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-17",
+      "name": "Jae Im Kim",
+      "group": "Advisory Board Member",
+      "role": "Chair",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-18",
+      "name": "Kyungwan Min",
+      "group": "Advisory Board Member",
+      "role": "Member",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-19",
+      "name": "Young Ju Han",
+      "group": "Advisory Board Member",
+      "role": "Member",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-20",
+      "name": "Jeremy J Hong",
+      "group": "Advisory Board Member",
+      "role": "Member",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-21",
+      "name": "Jae Yul Kim",
+      "group": "Advisory Board Member",
+      "role": "Member",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-22",
+      "name": "Peter Kim",
+      "group": "Staff",
+      "role": "Director of Admission",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-23",
+      "name": "Chul Baik",
+      "group": "Staff",
+      "role": "Director of Master Program",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-24",
+      "name": "Sang Tae Hong",
+      "group": "Staff",
+      "role": "Director of Doctoral Program",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-25",
+      "name": "Peter Kim",
+      "group": "Staff",
+      "role": "Registrar",
+      "photo": "",
+      "visible": true
+    },
+    {
+      "id": "person-26",
+      "name": "Emily Lee",
+      "group": "Staff",
+      "role": "Director of Student Services",
+      "photo": "",
+      "visible": true
+    }
+  ],
+  "documents": [],
+  "pages": [
+    {
+      "id": "about-gst",
+      "title": "About GST",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nFOUNDING PHILOSOPHY\n\nGalilee School of Theology was founded on the tradition of Christianity and brought to life by the educational vision of Dr. Jeremy J. Hong.\n\nIn August 1978, Dr. Jeremy J. Hong came to the United States in order to investigate the unique nature of Christianity among world religions. After completion of his studies at Southern Methodist University and Emory University, he arrived at the conclusion that the core of Christianity is the life and vision of the Galilean Jesus. According to his faith, Jesus’ vision could be implemented here on earth, and thus it is be possible for any person to live his or her life as Jesus did. After more than 20 years of teaching experiences in Seoul, Korea and Southern California, Dr. Hong progressed to another chapter of theological thinking. He now believes that we are in serious need of a new paradigm of theological education, focusing on a sensible Christian message, social credibility for Christian life, and user-friendly Christian values.\n\nVISION STATEMENT\n\nThe vision of Galilee School of Theology is to build a beautiful community of Christians with intellectually sensible Gospel and practically credible social life.\n\nMISSION STATEMENT\n\nThe mission of Galilee School of Theology as a professional, graduate-level school is to improve the credibility of the Christian story and Christian life\n\nVALUE STATEMENT [COMMITMENTS]\n\nTo accomplish our mission, we commit to the following values as educational outcomes.\n\nUnderstanding:\n\nLet students do their very best to understand their own Christian traditions, not merely to repeat and confess them.\n\nCritical Thinking:\n\nThe “Three Big Questions” [In what sense? On what ground? For what/whom?] exercise in various contexts will lead students to a newlevel of critical thinking.\n\nReadiness to Learn from Others:\n\nReadiness for constant learning is essential to be ever-maturing people in this global and postmodern age.\n\nWe must be ready to learn from everyone with self-confidence, respect and dignity, while valuing individual, cultural, and religious differences.\n\nEmpowering to Commit:\n\nWe will empower students to commit to the vision and cause by discerning it for themselves.\n\nSustaining the Vision of Jesus:\n\nWe will do our best to sustain the vision of Galilean Jesus, which was anchored on passionate criticism of the established and compassionate hospitality of the underprivileged, but which was so unfortunately and prematurely crushed under the violent and self-righteous wings of Christendom.\n\n*Mission Statement and Commitments, revised and adopted by the Board of Trustees, GST, January 12, 2014.",
+      "source": "https://gstla.com/about-gst/",
+      "visible": true
+    },
+    {
+      "id": "about-gst/welcome-from-the-president",
+      "title": "President’s Greetings",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nWELCOME from THE PRESIDENT\n\nWelcome to Galilee School of Theology!\n\nWhether you have arrived here in search of something special or just by chance, welcome! You will find at Galilee School of Theology a unique community of learning as we work together for greater life and a more creative society.\n\nAs you explore this site, I hope you get a sense of the original and creative spirit of the Galilee School of Theology. If you are interested in pursuing a sensible story of the Galilean Jesus, in the context of radical & open Christianity, there is no better place for that than Galilee School of Theology. If you seriously seek to re-design your life, I welcome you here. Our outstanding faculty, dedicated staff, and passionate student body create a rich environment for the thinking and visioning of a life of faith.\n\nWe are affiliated with the United Jesus Church, a church with a radically inclusive mission. Our ecumenical community brings together learners from a wide variety of locations, ages, sexual orientations, and faith traditions.\n\nIf you are interested in meeting the Galilean Jesus and being a wholly mature person through a new design of your life, Galilee School of Theology will be an exciting and fulfilling place for you. Welcome!",
+      "source": "https://gstla.com/about-gst/welcome-from-the-president/",
+      "visible": true
+    },
+    {
+      "id": "about-gst/why-gst",
+      "title": "Why GST",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nWhy Galilee School of Theology?\n\nINTERESTING in Learning Theology?\n\nLooks like something sacred & secret? Truly “yes it is!” Theology, as we experience it, gives life-designing wisdom[Power].\n\nDoing-theology is exiting.\n\nDoing-theology is worthy.\n\nOnly if it starts from our own questions and returns to serve them.\n\nWhy do we need a new PARADIGM of doing-theology?\n\nPlease refer to Dr. Ronald J. Sider(Ph.D., Yale), Scandal of Evangelical Conscience, even though we do not follow his “exit-prescription” from the dead end, “Go to the Biblical Faith.”\n\nNo Way!\n\nLet the ancient Good story make sense again!\n\nSENSIBILITY of Christian Story & Christian Life.\n\nThis is the Aim of Galilee School of Theology.",
+      "source": "https://gstla.com/about-gst/why-gst/",
+      "visible": true
+    },
+    {
+      "id": "about-gst/faculty-staff",
+      "title": "Faculty & Staff",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nTheology Program Faculty\n\nChul Chul\n\nDr\n\nProfessor of Christian Education / Ph.D., Claremont School of Theology, KMC pastor\n\nSang Tae Hong\n\nDr\n\nProfessor of Christian History / Ph.D., Claremont Graduate University, KPC pastor\n\nJeremy J Hong\n\nDr\n\nProfessor of Systematic Theology and Ministry / Ph.D., Emory University, UJC pastor\n\nJae Yul Kim\n\nDr\n\nProfessor of Spirituality / STM, San Francisco Theological Seminary, in D.Min., Fuller Theological Seminary, PCUSA pastor\n\nSang Eui Kim\n\nDr\n\nProfessor of Philosophy and Theology / Ph.D., University of Pittsburgh, PCUSA pastor\n\nCynthia Ethusian Exum\n\nProfessor of New Testament\n\nDavid Sang Chan Han\n\nDr\n\nProfessor of Systematic Theology\n\nSung Kwan Hong\n\nDr\n\nProfessor of Missiology\n\nPaul Jin Seok Lee\n\nDr\n\nProfessor of Ministry\n\nSamuel Song\n\nDr\n\nProfessor of Practical Theology\n\nSoo Song Oh\n\nDr\n\nProfessor of Biblical Theology\n\nAdjunct Faculty\n\nIn Chul Han\n\nDr\n\nProfessor of Theology / Ph.D., Drew University, KMC pastor\n\nJoon W Kim\n\nDr\n\nProfessor of Christian Ecology / Ph.D., Drew University, KMC pastor\n\nJunghee Kim\n\nDr\n\nProfessor of Chinese Classics\n\nYoung C Kim\n\nDr\n\nProfessor of Social Ethics\n\nYeon Hee Yoo\n\nDr\n\nProfessor of Hebrew Bible Studies\n\nAdvisory Board Member\n\nJae Im Kim\n\nMs\n\nChair\n\nKyungwan Min\n\nMs\n\nMember\n\nYoung Ju Han\n\nMember\n\nJeremy J Hong\n\nDr\n\nMember\n\nJae Yul Kim\n\nRev\n\nMember\n\nStaff\n\nPeter Kim\n\nMs\n\nDirector of Admission\n\nChul Baik\n\nDr\n\nDirector of Master Program\n\nSang Tae Hong\n\nDr\n\nDirector of Doctoral Program\n\nPeter Kim\n\nMr\n\nRegistrar\n\nEmily Lee\n\nMs\n\nDirector of Student Services",
+      "source": "https://gstla.com/about-gst/faculty-staff/",
+      "visible": true
+    },
+    {
+      "id": "academics/program",
+      "title": "Program",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nGalilee School of Theology currently offers the following programs:\n\n2 Master programs and 1 Doctoral Program\n\nMaster’s Degree Programs\n\nThe time frame for each Master’s degree class is four (4) hours per week, for a total of ten (10) weeks. At the completion of forty class hours per course, 4 quarter units will be earned. Requirements of the completion of Master Programs are followings:\n\nMaster of Divinity (M.Div): for Ordained Minister\n\n120 quarter units [108 class units + 12 units of internship]\n\nMaster of Sacred Theology (STM): for Lay Leader\n\n72 units including Master’s thesis\n\nDoctoral Program\n\nThe time frame for Doctoral degree class is four (4) hours per week, for a total of ten (10) weeks. After the completion of 40 class hours, 4 quarter units will be awarded. Requirements for the Doctoral programs are followings:\n\nDoctor of Sacred Theology (STD): for Christian Teacher\n\n96 Quarter units = 72 quarter units + Dissertation (24 quarter units)\n\n1. MASTER OF DIVINITY (M.DIV)\n\nThe Master of Divinity Degree is a professional degree, which will equip graduates with the comprehensive graduate education necessary for becoming an ordained Minister. Upon successful completion of the program, graduates are expected to attain the following:\n\nA competent professional skill in preaching the Bible, caring congregation, and leading worship as an ordained minister.\n\nA healthy balance among the biblical, historical, theological, and practical areas of study essential for developing organizational, managerial, and counseling skills as an ordained minister.\n\nA thorough knowledge and understanding of the traditions.\n\nExposure to contemporary theological issues with the goal of equipping students to think independently and constructively in areas vital to Christian ministry.\n\nDegree Requirements\n\nSuccessfully complete 120 quarter units of the following coursework with a minimum cumulative grade point average of 2.0 on a 4.0 scale:\n\nComplete 72 quarter units of Common Core Courses, including Master’s Thesis of 4 units\n\n17 Common Core Courses of 68 units are followings:\n\n*5 Courses in Area I [Bible and Early Church]- 20 quarter units\n\n*6 Courses in Area II [History and Theology]- 24 quarter units\n\n*6 Courses in Area III [Practice of Faith in the Context]- 24 quarter units\n\nAnd\n\n* Master’s Thesis of 4 units\n\n* Complete 12 quarter units of Internship (Required: 3 quarters of internship)\n\n* Complete 36 quarter units of Elective Courses\n\n* Time Limit\n\nThe Master of Divinity program must be completed within 4 years from the time the student commenced the first course, as a regular student, which applies to the degree requirements. This time limit may be extended due to special extenuating circumstances.\n\nThe Course Description of Master of Divinity\n\n1) 5 Courses in Area I [Bible and Early Church]\n\nBE371 New Testament Greek I\n\nIntroduction to the grammar and vocabulary of the Greek New Testament. For students with no training in Greek.\n\nBE320 Prophets and the Prophetic Tradition\n\nThis course introduces the prophetic literature of the Old Testament/Hebrew Bible in relation to its ancient Near Eastern historical context. Attention is given to the historical contexts, literary history, and theological themes of this literature and its significance for the work of the church today. Seminar sessions designed to enable students to develop their exegetical and teaching skills complement lectures and assigned readings in which current biblical scholarship is presented.\n\nBE340 The Book of Daniel and Apocalyptic Literature\n\nStudy and interpretation of representative examples of post-exilic prophecy and the movement from prophecy to apocalyptic in the book of Daniel. Exploring the nature of apocalyptic literature and its development after Israel’s exile, with a focus on theological theme and contemporary issues concerning the future of the Church and the world.\n\nBE370 New Testament Introduction\n\nContent of the New Testament writing in its historical setting and special attention to its relevance today. Required of students who have not had satisfactory study in the New Testament. This course is a prerequisite for all subsequent New Testament courses.\n\nBE373* Pauline Christianity\n\nPaul’s life, letters, and thoughts are considered historically and in their bearing upon Christian theology.\n\n2) 6 Courses in Area II [History and Theology]- 30 Units\n\nHT310 Theology I: History of Christian Theology\n\nA survey of the major philosophers of the West whose thought has contributed to the development of Christian theology. One-hour study section is required.\n\nHT311 Introduction to Doing Christian Theology\n\nMethodological survey course in ancient, medieval, and modern Christian thought. Basic introduction course covers key concepts in Christian theology.\n\nHT313 Systematic Theology I (Introduction to the CREDO)\n\nSystematic theology attempts to articulate in a coherent way the church’s claims regarding the truth of the Gospel of Jesus Christ. We will examine the contexts, tasks, sources and norms of theology. We will also engage classic and contemporary teachings about the Triune God and the wondrous creation of a glorious Creator.\n\nHT330 Jesus Renaissance and Church Renewal\n\nThis course examines the history of Europe from the late fourteenth to the early seventeenth century in prospective with the moral collapse of the contemporary Christianity. Through the course students will learn the importance of the critical spirit and Humanism of Jesus and Renaissance, which is precisely in serious demand to remand the decline of Christianity.\n\nHT382 Philosophy and Religious Language\n\nPhilosophical introduction to issues in understanding of Religious languages, with special attention to Personal-Theistic Christian language.\n\nHT466 Postmodern Theologies\n\nThe course examines the implications of postmodern theories for the development of theology, specifically focusing on the nature of subjectivity and the transformation of moral philosophy and ethics engendered by postmodernism’s critical reevaluation of the relationship between the Self and the Other.\n\n3) 6 Courses in Area III [Practice of Faith in the Context]\n\nPC307 Theology and Practice of Stewardship\n\nExploration of a biblical, theological, ethical and practical understanding of stewardship, with the development of a holistic stewardship program for congregational life.\n\nPC330 Theological Understanding of Worship\n\nCorporate worship is analyzed in terms of love, faith, and hope. Preaching and sacramental and pastoral rites are placed in an ecclesiological and missiological context.\n\nPC341 Prayer in the Christian Tradition.\n\nThis course invites careful attention to the practices of corporate and personal prayer within the believing community from Old Testament times to the present. Experience of prayer, class discussion, readings, and course assignments will assist us in our discovery of the formative and transformative nature of the relational dialogue God enters into with us, and we with God.\n\nPC367 Church Leadership, Administration and Finance\n\nThis is a basic course in understanding the nature of leadership and especially the nature of leadership within the context of a church community. A special focus will be place upon the function of leadership in the process of creating substantive and meaningful transformation in parish systems and in the lives of parishioners. Intentional reflection on leadership issues and images which are found in the Holy Scriptures and their applicability to present-day experience is a regular part of the course design. The course will strike a balance between the theoretical understanding of leadership theories and models and their practical application in a congregational setting.\n\nPC370 Basics of Pastoral Care and Counseling\n\nBasic principles and skills of pastoral counseling and their application to pastoral situations including informal, crisis, grief, referral, marriage/family, ethical and spiritual issues.\n\nPC381 Education and Formation in the Church\n\nChanging perspectives of education and the life of the church. Special attention to the contemporary context and the congregational unit.\n\n2. MASTER OF SACRED THEOLOGY (STM)\n\nThe Master of Sacred Theology Degree is an academic degree, which will equip graduates with the comprehensive graduate education necessary for advanced studies. Upon successful completion of the program, graduates are expected to attain the following:\n\nDeep understanding of Christian traditions for enlightened understanding of oneself.\n\nExposure to contemporary theological issues with the goal of equipping students to think independently and constructively in all areas is vital to Christian social life and lay ministry.\n\nDegree Requirements\n\nSuccessfully complete 72 quarter units of the following coursework with a minimum cumulative grade point average of 2.0 on a 4.0 scale:\n\n9 Common Core Courses of 36 units are followings:\n\n*3 Courses in Area I [Bible and Early Church]-12 quarter units\n\n*4 Courses in Area II [History and Theology]-16 quarter units\n\n*2 Courses in Area III [Practice of Faith in the Context]-8 quarter units\n\nAnd\n\n* Complete 4 quarter units of Master’s Thesis\n\n* Complete 32 quarter units of Elective Courses [Student may take a 4 unit Internship as “religious Leadership training” with Dean’s permission.]\n\n* Time Limit\n\nThe Master of Sacred Theology program must be completed within 3 years from the time the student commenced the first course, as a regular student, which applies to the degree requirements. This time limit may be extended due to special extenuating circumstances.\n\nThe Course Description of Master of Sacred Theology\n\n1) 3 Courses in Area I [Bible and Early Church]\n\nBE320 Prophets and the Prophetic Tradition\n\nThis course introduces the prophetic literature of the Old Testament/Hebrew Bible in relation to its ancient Near Eastern historical context. Attention is given to the historical contexts, literary history, and theological themes of this literature and its significance for the work of the church today. Seminar sessions designed to enable students to develop their exegetical and teaching skills complement lectures and assigned readings in which current biblical scholarship is presented.\n\nBE472 The Gospel of Mark\n\nEnglish exegesis of the gospel according to Mark.\n\nBE373* Pauline Christianity\n\nPaul’s life, letters, and thoughts are considered historically and in their bearing upon Christian theology.\n\n2) 4 Courses in Area II [History and Theology]\n\nHT311 Introduction to Doing Christian Theology\n\nMethodological survey course in ancient, medieval, and modern Christian thought. Basic introduction course covers key concepts in Christian theology.\n\nHT313 Systematic Theology I (Introduction to the CREDO)\n\nSystematic theology attempts to articulate in a coherent way the church’s claims regarding the truth of the Gospel of Jesus Christ. We will examine the contexts, tasks, sources and norms of theology. We will also engage classic and contemporary teachings about the Triune God and the wondrous creation of a glorious Creator.\n\nHT382 Philosophy and Religious Language\n\nPhilosophical introduction to issues in understanding of Religious languages, with special attention to Personal-Theistic Christian language.\n\nHT466 Postmodern Theologies\n\nThe course examines the implications of postmodern theories for the development of theology, specifically focusing on the nature of subjectivity and the transformation of moral philosophy and ethics engendered by postmodernism’s critical reevaluation of the relationship between the Self and the Other.\n\n3) 2 Courses in Area III [Practice of Faith in the Context]\n\nPC340 Moral Theology\n\nSituates the moral life and contemporary issues within the Christian theological tradition. As a capstone for the core curriculum, requires interdisciplinary work, particularly in relation to each student’s major and/or prospective career.\n\nPC382 Foundations of Christian Education\n\nHelps to develop a practical theology of religious education. Focuses on the theological foundations of faith education, including an understanding of the spiritual formation of children and adults. Students also study specific strategies for catechesis including planning, teaching methods, catechetical formation.\n\n3. DOCTOR OF SACRED THEOLOGY (STD)\n\nThe Doctor of Sacred Theology Degree is an academic degree with end-user friendly mind, which will equip graduates with the comprehensive graduate education necessary to serve the church as teacher. Upon successful completion of the program, graduates are expected to attain the following:\n\nA comprehensive understanding of the Bible, Christian traditions and contemporary spiritual situations;\n\nA professional skill in communicating various religious visions\n\nDegree Requirements\n\nSuccessfully complete 96 quarter units of the following coursework with a minimum cumulative grade point average of 2.0 on a 4.0 scale:\n\nComplete 72 quarter units of courses\n\nComplete 24 quarter units of dissertation\n\n4 Common Core Courses of 16 units are followings:\n\n1 Course in Area I [Bible and Early Church]\n\nBE674* Bible and Preaching\n\n1 Course in Area II [History and Theology]\n\nHT601* Critical Review of the Christian Ideas of Salvation\n\n1 Course in Area III [Practice of Faith in the Context]\n\nPC601* Doing Theology in the Ministerial Context\n\n1 Course for Dissertation Preparation\n\nHT630 Directed Studies\n\n* Complete 56 quarter units of Elective Courses\n\n* Complete 24 quarter units of Dissertation\n\n* Time Limit\n\nThe Doctor of Theology program must be completed within 4 years from the time a student begins the first course, as a regular student, and applies for the degree requirements. This time limit may be extended due to special extenuating circumstances.\n\nThe Course Description of Doctor of Sacred Theology\n\n1) 1 Course in Area I [Bible and Early Church]\n\nBE 674 Bible and Preaching\n\nAn interdisciplinary “exegesis for preaching” course team-taught by faculty from both Bible and Theology departments. This course helps students move from exegetical work to the sermon, attending to preaching that continues both the substance of the biblical text and its form and function.\n\n2) 1 Course in Area II [History and Theology]\n\nHT 601 Critical Review of the Christian Ideas of Salvation (8 Units)\n\nAn interactive survey of basic ideas of Atonement and Eschaton with particular attention to seeker’s value.\n\n3) 1 Course in Area III [Practice of Faith in the Context]\n\nPC 601 Doing Theology in the Ministerial Context\n\nThis course teaches to do one’s own theology in relating the Christian traditions to one’s own ministerial context. What are the issues of my people? How do they struggle with them? What could the Gospel help them? In the class all participants will tackle together these questions.\n\n4) 1 Course for Dissertation Preparation\n\nHT630 Directed Studies\n\nStudent writes a major paper on the topic chosen by the student in consultation with the instructor. Required of all Doctoral students and designed to prepare for the dissertation.",
+      "source": "https://gstla.com/academics/program/",
+      "visible": true
+    },
+    {
+      "id": "academics/tuition-fee",
+      "title": "Tuition & Fee",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nThe Enrollment Agreement obligates the student and the school for the entire program of instruction. The student’s financial obligations will be calculated in accordance with the school’s refund policy in the contract and this school catalog. Registration, tuition and book/supply costs for each program are listed below. The Galilee School of Theology Catalog is available at no charge and will be provided to each enrolled prior to enrollment. The school will work with each student to determine the best financial arrangement to meet their obligation for tuition. The school provides a voluntary prepayment plan to students and their families to help reduce the costs upon entry into training. Details are available through the financial representative.\n\n*Tuition\n\nTuition Table\n\nMaster of Sacred Theology\n\nMaster of Divinity\n\nDoctor of Sacred Theology\n\nTuition\n\n$14,400.00\n\n$24,000.00\n\n$22,500.00\n\nRegistration Fee\n\n$150.00\n\n$150.00\n\n$150.00\n\nBooks and Supplies\n\n$1,400.00\n\n$1,800.00\n\n$1,400.00\n\nTotal Tuition Cost\n\n$15,950.00\n\n$25,950.00\n\n$24,050.00\n\nNumber of units\n\n72\n\n120\n\n90\n\nCost per Unit\n\n$200.00\n\n$200.00\n\n$250.00\n\nReturned Check\n\n$20.00\n\n$20.00\n\n$20.00\n\nTranscript Fee\n\n$25.00\n\n$25.00\n\n$25.00\n\nCourse Registration\n\nFee per Quarter\n\n$50\n\n$50\n\n$50\n\nTuition charges are based on the amount the number of units necessary for graduation, multiplied by\n\nthe cost per unit.\n\n*Registration Fee\n\nThis is a non-refundable fee for administrative and office costs.",
+      "source": "https://gstla.com/academics/tuition-fee/",
+      "visible": true
+    },
+    {
+      "id": "academics/maintain-status-f1",
+      "title": "Maintain Status F1",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nIn order to maintain your F-1 visa status, Students must:\n\nKeep your passport valid at all times.\n\nAttend the school and degree program indicated on your I-20.\n\nRequest a new form if there is any change in the Student’s degree level or major.\n\nCarry a full course of study (8 credit hours for all graduate level students)\n\nKeep personal I-20 form valid at all times. Check the expiration date on first page to make sure that it is always Request a new form if any major changes occur in your situation (e.g., changes in source of funding, marital status, major, degree program).\n\nNotify the University of each change of local address within 10 days of the move.\n\nFollow the required procedures (with the help of the Designated School Official/International Advisor) when\n\nApplying for extension of stay\n\nTransferring to or from another school\n\nApplying for Optional Practical Training (OPT)\n\nWithdrawing from the school\n\nRefrain from off-campus employment without U.S. Immigration and Customs Enforcement (ICE) or school authorization. Off-campus work permission is approved ONLY by U.S. Immigration and Customs Enforcement (ICE) in case of an extraordinary circumstance. It is illegal to work without authorization and Students are subject to deportation.",
+      "source": "https://gstla.com/academics/maintain-status-f1/",
+      "visible": true
+    },
+    {
+      "id": "academics/financial-aids",
+      "title": "Financial Aids",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nFINANCIAL POLICIES\n\n1. Financial Assistance\n\nAt the present time, Galilee School of Theology does not offer federal financial aid to students. However, Galilee School of Theology offers a limited number of scholarships on the basis of high scholastic achievement, and the financial needs of the students. Applications for scholarship assistance should be made to the Director of Admissions.\n\n2. Student Budget\n\nIn addition to the direct costs of your education, it is important that you develop a budget to identify other financial obligations that you may incur when attending school. These expenses may include transportation, childcare, personal expenses, etc. The school’s student service representative will assist you with this budget.\n\n3. Payment Methods\n\nStudents must pay the required registration fee and tuition on or before the beginning of each quarter. The Master degree programs cost $200.00 per quarter unit. Doctoral programs cost are $250.00 per quarter credit. Tuition does not cover the cost of registration, books, and other related expenses. Students are responsible for acquiring the textbooks. Some courses require more than one textbook.\n\nGalilee School of Theology accepts the following forms of payment:\n\nCash\n\nPersonal Checks\n\nMoney Orders\n\nTraveler’s Checks\n\nCashier’s Checks\n\n4. Books\n\nAn itemized list of the textbooks used for each program is attached to, or listed in the course syllabus that each student receives in their particular course of study.\n\n5. Course Challenge Fee\n\nA $100.00 fee per course will be charged for any course challenged by students. If the challenge test is not passed, then the student will be required to take the course for credit, and the fee paid for the challenge test will be applied toward the tuition of the class.\n\n6. Returned Check\n\nA $20.00 fee will be charged if a check is returned for insufficient funds. This fee is added to the amount of the returned check, and the total payment must be made by cashier’s check or money order.\n\n7. Refund and Cancellation of Agreement\n\nThe Student has the right to cancel this enrollment agreement and obtain a refund of charges paid through attendance on the first day of class, or the seventh (7th) day after enrollment, whichever is later, and obtain a full refund, minus the registration fee, by submitting a written notice to this School no later than the second day of instruction.\n\nCancellation occurs when the student gives written notice of cancellation to the Director, at the address of the School, shown on this agreement. The Student can also mail, hand deliver, fax or telegram the cancellation. The written notice of cancellation, if sent by mail, is effective when deposited in the mail, properly addressed with prepaid postage. Cancellation notices are to be addressed to: Galilee School of Theology, 1000 Venice Blvd, Los Angeles, CA 90015\n\n8. WITHDRAWAL FROM COURSE:\n\nThe Student has the right to withdraw from School at any time. If the Student withdraws from the course of instruction after the cancellation period, the School will remit a pro-rata refund for the unused portion of the tuition and other refundable charges if the student has completed up to 70% of training or less of the instruction within 30 days. The amount of the refund is determined by deducting the registration fee from the total tuition charge, then dividing the remainder by the number of hours in the course to calculate the hourly charge. The refund is the amount in excess of what the student owes for total hours of instruction completed, excluding the non-refundable $125 registration fee.\n\n9. Determination of the Withdrawal Date\n\nThe student’s withdrawal is the last date of academic attendance as determined by the institution from its attendance records. The withdrawal date for a student who does not return from an approved leave of absence is set retroactively to the last date of attendance, as determined by the institution’s attendance records.",
+      "source": "https://gstla.com/academics/financial-aids/",
+      "visible": true
+    },
+    {
+      "id": "academics/scholarship-and-grant-policies",
+      "title": "Scholarship and Grant Policies",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nSCHOLARSHIP and GRANT FOUNDATION\n\nThe School Foundation awards scholarships and grants to students in good standing. To qualify for this award, students must be enrolled on a full-time basis. School officials, directors and/or members of their immediate families are not eligible for an award. The student must submit a completed application and be enrolled at GST.\n\nAWARD DETERMINATION PROCESS\n\nA committee appointed by the GST Board of Advisors (the Board) determines awards annually based on some or all of the following criteria in no order of priority:\n\nAcademic achievement, awards and honors\n\nFinancial need\n\nLeadership experiences\n\nAchievements in Music\n\nCommunity Involvement\n\nCareer goals and objectives\n\nThe decisions of the committee are final upon approval by the Board and there is no process of appeal. The deliberations of the committee are considered personal and confidential because of the nature of the material submitted in the application. Board members are not allowed to share information about an applicant or the Board’s deliberations and decisions other than that expressly granted by the applicant in writing.\n\nAPPLYING FOR AN AWARD\n\nAward application forms are available from GST no later than October 1st each year.\n\nTo qualify for consideration, an applicant must complete and sign an application and send it to the address on the application by the date indicated. All required supporting documentation for an application, such as a personal photograph and an official transcript, must also be sent by the date indicated on the application. The date sent is the postmark date, facsimile receipt date or electronic mail date stamp. All application materials submitted are the property of GST and will not be returned to the applicant or released to other parties internal or external to GST.\n\nAll applicants are given equal consideration based on the applications submitted for each specific academic year. Previous award recipients may apply for consideration every year but they receive no priority over applicants who have not previously received an award.\n\nTYPES OF AWARDS\n\nThe SCHOLARSHIP for ACADEMIC EXCELLENCE – This scholarship is awarded to students who demonstrate academic excellence and financial need and who provide leadership and service to their community. Award amounts rang from one-thousand dollars to as much as four-thousand dollars.\n\nThe GST ADVISORY BOARD SCHOLARSHIP – This award supports theological and educational pursuits. Each award given to a student is in the amount of one-thousand five-hundred dollars per academic year, but it can be more based on available funds.\n\nFUNDING OF AWARDS\n\nThe GST Advisory Board establishes the amount of money available for awards annually based on earnings on investments and other funds available at the discretion of the Board. The Scholarship Committee Chairman, with advice from Chancellor, is responsible for submitting a motion to the Board for funding of awards. Funding is approved no later than December, so the Scholarship Committee can determine the number and size of the awards for each academic year.\n\nANNOUNCEMENT OF AWARDS\n\nThe Board determines the award recipients and amounts during the month of November. The recipients are notified in writing in early December. Applicants who do not receive an award are notified at the same time. A list of awards with recipient names, and size of award is provided to all the members of the Advisory Board, concurrent with the notification to award recipients.\n\nPublic announcement of awards is made as soon as possible after notification is sent to the recipients. The size of the awards is not revealed publicly. The GST website and other such publications are the primary means for public announcement. Each recipient’s name, hometown and major are typically published with a photograph of the recipient. A copy of the award announcement letter is sent to the recipients, with a cover letter from the Board.\n\nDECLINED OR RETURNED AWARDS\n\nShould an award be declined or returned, the Board may apply that award to another applicant if done before December 15 of the award year. Declined and returned awards are not available for distribution after this date and will be returned to the scholarship fund.\n\nMETHOD OF AWARD PAYMENT\n\nAwards are paid directly to GST. Award funds are not paid directly to a student except by the consent of the Board. Award payments are applied only to tuition, fees, books, supplies, equipment and other costs eligible under Internal Revenue Code section 117 and other applicable regulations. Funds are issued by check after the award recipient is enrolled in school, and the recipient returns a signed Information Request Form to GST.\n\nMID-YEAR PROGRESS REPORT\n\nEach recipient is expected to provide a progress report to the Board during the second term of the academic year. This report includes a copy of the grade report from the first term, a copy of the student’s class schedule for the second term and an indication of any change in the student’s enrollment status. A request for this progress report is sent to the student in the month of January.",
+      "source": "https://gstla.com/academics/scholarship-and-grant-policies/",
+      "visible": true
+    },
+    {
+      "id": "academics/academics-calendar",
+      "title": "Academics Calendar",
+      "body": "Fall Quarter 2026\n\nSep. 1-Nov. 13\n\nStudent Registration and Orientation\n\nAug. 17-21\n\nNew Student Orientation\n\nAug. 24\n\nFirst day of classes of the Fall Quarter\n\nSep. 1\n\nLabor Day – Academic Holiday\n\nSep. 7\n\nLast day to add class or register late\n\nSep. 11\n\nLast day to drop classes\n\nSep. 25\n\nColumbus Day – Academic Holiday\n\nOct. 12\n\nLast day to withdraw classes with a passing grade “WP”\n\nOct. 16\n\nFinal examination\n\nNov. 9-13\n\nStudent Registration for Winter Quarter 2027\n\nNov. 9-13\n\nVeteran’s Day – Academic Holiday\n\nNov. 11\n\nLast day of Classes of the Fall Quarter\n\nNov. 13\n\nEnd of Quarter\n\nNov. 13\n\nThanksgiving Vacation – Academic Holiday\n\nNov. 23-26\n\nWinter Quarter 2027\n\nNov. 30-Feb. 19, 2027\n\nStudent Registration and Orientation\n\nNov. 2 – Nov. 6\n\nNew Student Orientation\n\nNov. 16\n\nFirst day of classes of the Winter Quarter\n\nDec. 1\n\nLast day to add class or register late\n\nDec. 11\n\nChristmas Vacation & New Year – Academic Holiday\n\nDec. 21-Jan. 2, 2027\n\nLast day to drop classes\n\nJan. 15\n\nMartin Luther King Jr. Day- Academic Holiday\n\nJan. 18\n\nLast day to withdraw classes with a passing grade “WP”\n\nJan. 22\n\nPresident’s Day – Academic Holiday\n\nFeb. 15\n\nFinal examination\n\nFeb. 16-19\n\nLast day of classes of the Winter Quarter\n\nFeb. 19\n\nEnd of Quarter\n\nFeb. 19\n\nStudent Registration for Spring Quarter 2027\n\nFeb. 16-19\n\nSpring Quarter 2027\n\nMarch 1 – May 15\n\nStudent registration and orientation\n\nFeb. 16 – 19\n\nNew Student Orientation\n\nFeb. 23\n\nFirst day of classes of the Spring Quarter\n\nMarch 2\n\nLast day to add class or register late\n\nMarch 12\n\nEaster Vacation – Academic Holiday\n\nMarch 22-29\n\nLast day to drop classes\n\nMar. 29\n\nLast day to withdraw classes with a passing grade “WP”\n\nApril 23\n\nFinal examination\n\nMay 10-14\n\nStudent Registration for Summer Quarter 2027\n\nMay 10-14\n\nLast day of classes of the Spring Quarter\n\nMay 14\n\nEnd of Quarter\n\nMay 14\n\nGraduation Day\n\nJune 5\n\nStudent Registration for Summer Quarter 2027\n\nMay. 10 – 14\n\nSummer Quarter 2027\n\nJune 1 – Aug. 6\n\nStudent registration and orientation\n\nMay 10-14\n\nNew Student Orientation\n\nMay 25\n\nFirst day of classes of the Summer Quarter\n\nJun. 1\n\nLast day to add class or register late\n\nJune 11\n\nIndependence Day” day off – Academic Holiday\n\nJuly 5\n\nLast day to drop classes\n\nJuly 9\n\nLast day to withdraw classes with a passing grade “WP”\n\nJuly 16\n\nFinal examination\n\nAug. 2-6\n\nLast day of classes of the Summer Quarter\n\nAug. 6\n\nEnd of Quarter\n\nAug. 6\n\nStudent Registration for Fall Quarter 2027\n\nAug. 16-20",
+      "source": "https://gstla.com/academics/academics-calendar/",
+      "visible": true
+    },
+    {
+      "id": "academics/course-schedule",
+      "title": "Course Schedule",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nFall 2026\n\nSeptember 1- November 14\n\nDAY\n\nTIME\n\nCOURSE\n\nINSTRUCTOR\n\nROOM\n\nTue\n\n6:30 PM – 10:00 PM\n\nHT341\n\nProvidential History\n\nProf. Daniel Strand\n\n414\n\nTue\n\n6:30 PM – 10:00 PM\n\nPC347\n\nAngels In Our Midst\n\nProf. Daniella Masterson\n\n422\n\nThu\n\n6:30 PM – 10:00 PM\n\nPC500\n\nChristian Apologetics in the Modern Intellectual Era\n\nProf. Kwiho Park\n\n414\n\nFri\n\n6:30 PM – 10:00 PM\n\nHT 500\n\nWorkshop for Master’s Thesis\n\nProf. Jeremy Hong\n\nOnline\n\nSat\n\n9:00 AM – 1:00 PM\n\nBE472\n\nThe Gospel of Mark\n\nProf. Jae Y. Kim\n\n414\n\nSun\n\n9:00 AM – 1:00 PM\n\nPC 308\n\nInternship\n\nDirector\n\nLocal Church\n\n* Sunday Service, 4 hours Credit for Internship",
+      "source": "https://gstla.com/academics/course-schedule/",
+      "visible": true
+    },
+    {
+      "id": "academics/school-important-date",
+      "title": "School Important Date",
+      "body": "Fall\n\n2020\n\nStudent registration and orientation\n\nAug 17 – 21\n\nLast day to add class or register late\n\nSep. 18\n\nStudent Registration for Winter Quarter 2021\n\nNov 9-13\n\nWinter\n\n2021\n\nStudent registration and orientation\n\nNov. 9 – Nov. 13\n\nLast day to add class or register late\n\nDec. 11\n\nStudent Registration for Spring Quarter 2021\n\nFeb. 16-19\n\nSpring\n\n2021\n\nStudent registration and orientation\n\nFeb.16-19\n\nLast day to add class or register late\n\nMar. 19\n\nStudent Registration for Summer Quarter 2021\n\nMay 17-21\n\nSummer\n\n2021\n\nStudent registration and orientation\n\nMay 17-21\n\nLast day to add class or register late\n\nJune 25\n\nStudent Registration for Fall Quarter 2021\n\nAug. 9-13",
+      "source": "https://gstla.com/academics/school-important-date/",
+      "visible": true
+    },
+    {
+      "id": "admissions",
+      "title": "Admissions",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\n1. General Admissions Policy\n\nPotential applicants are to contact the admission office at Galilee School of Theology by visiting the institution and meeting with an Admissions Representative. The representative will give a tour of the campus, provide detailed information on the institution’s programs and policies, discuss the applicant’s qualifications, and assist him/her in determining the best way to meet his/her career objectives. The applicant will also meet with a Financial Services representative to discuss tuition. If an inquiry is made by phone, the Admissions Representative will provide brief information about the programs, and invite the applicant to visit the school.\n\n1.1 International Student Admissions\n\nGST is authorized under Federal Law to enroll non-Immigrant alien students.\n\nAll international students who apply for the I-20 must have proof of financial stability in order to enroll at GST. International students can apply through the Admissions Office for all necessary paperwork or on-line at the school’s web site: www.gstla.com\n\nIn order to study at GST a foreign student must first obtain a student visa from their local U.S. Embassy or Consulate. In order to obtain a student visa, the student must first register at GST and provide the school with a completed I-20 Application, $125 non-refundable Registration Fee, and proof of financial support. Upon receiving the required documents, GST will issue you a completed I-20 with an Acceptance Letter. You must then take the I-20 and SEVIS I-901 fee receipt to your local embassy or consulate with your supporting financial documents.\n\nBefore a U.S. Consul or Embassy will grant you a student visa, you must prove that you will have sufficient funds to meet all your expenses while studying the U.S. Unless you show written evidence of having financial support for the entire time needed to complete your program, you will not be granted a student visa.\n\nAs of October 7, 2008 U.S. Immigration and Customs Enforcement and SEVIS have changed the policy for F-1 Visas, requiring a fee of $200 (SEVIS Form I-901 fee). You can pay at https://www.fmjfee.com/index.jhtml. This payment will have to be made before you attend your interview with the U.S. Consulate.\n\nFor more information on student visas,\n\nplease visit the U.S. Department of State website: http://travel.state.gov/visa/temp/types/types_1268.html\n\nPlease feel free to contact our admissions office for further questions.\n\nTo complete the Form I-901, you need one of the following documents:\n\nThe most recent Form I-20, Certificate of Eligibility of Nonimmigrant Student Status, issued by Student and Exchange Visitor Program (SEVP)-approved school you plan to attend.\n\nOr\n\nThe most recent Form DS-2019, Certificate of Eligibility for Exchange Visitor (J-1) Status, issued by the exchange visitor program you plan to participate in.\n\n2. General Standards\n\nApplicants are evaluated on the basis of academic abilities, personal and professional goals, character, and Christian commitment.\n\nSpecial Student Policy For those applying to The Master of Sacred Theology and Master of Divinity program applicants without an accredited bachelor’s degree:\n\nGalilee School of Theology has always been focused on helping students develop two capabilities: a vision for the Gospel and a passion for scholarship. If you are considering a program in Galilee School of Theology you can be certain an education at Galilee School of Theology is grounded in Christian faith and built on a solid foundation of academic study.\n\nIf you desire to explore a genuinely Christian ways to use your talents and skills in an academically challenging and spiritually maturing environment, we invite you to apply to Master of Sacred Theology and Master of Divinity program applicants whose gifts and calling have been verified by the church but who have not earned an accredited bachelor’s degree may be considered for admission to a Galilee School of Theology master’s program as Special Students. Candidates for admission as Special Students are required to demonstrate a readiness for success in a graduate course of studies at Galilee School of Theology. In addition, applicants must demonstrate at least 12 years of work experiences subsequent to the completion of a high school diploma and at least 3 years of full-time vocational ministry or at least five years of significant part-time ministry. Special Students are initially admitted on probation, but may eventually be removed from probation and Special Student status if they achieve student in good standing status.\n\n3. Application Process\n\nFor Graduate (Theology) Programs\n\nA completed and signed Application for Admission Form\n\nEnrollment Agreement\n\nCopy of College level and Master level (if applicable) official transcripts\n\nAn Essay (Personal and Religious Background with Vision Statement)\n\nCollege level transcript which indicates Bachelor degree is granted.\n\nMaster level (if applicable) official transcript indicates degree is granted.\n\nDeclaration of Financial Support\n\nNon-refundable Application Fee $150.00\n\nInternational Applicants\n\nIf you are a Permanent Resident of the United States, you must submit a copy of your Permanent Resident Card (Green Card) to the Office of Admissions. No Declaration of Financial Support is required.\n\n4. English Proficiency Requirements\n\nApplicants for Graduate (Theology) Programs are required to demonstrate English Proficiency.\n\nIf English is not the student’s native language, the student may be required to take the Test of English as a Foreign Language (TOEFL). The following scores are required for non-native English speakers applying to Theology programs at Galilee School of Theology: TOEFL 500(IBT 92). If a Graduate program applicant recently earned a Bachelor’s or Master’s degree from a recognized institution where English was the language of instruction, he or she may submit a written request to the Admissions Committee explaining why he or she should be excused from taking the TOEFL.\n\nThe school reserves the right to require English testing and/or support classes if your application materials and interviews indicate that your level of English proficiency may not be sufficient for theological studies. In addition, faculty at Galilee School of Theology may require students to take English support classes if students appear to be having difficulty in their studies. This is for your benefit. Galilee School of Theology offers top level English as a Second Language courses with a reputation for academic excellence. Your ability to communicate in English will be important for success in your studies at Galilee School of Theology.\n\n5. Transfer To and From Other Institutions\n\nApplicants who have attended theological seminaries in the United States or abroad may be given credit for the courses that are comparable to the courses offered at Galilee School of Theology, provided that the grades received are “C” or higher, and have been earned at institutions approved by the appropriate regulatory or accrediting agency recognized by the U.S. Department of Education. In awarding transfer credits, the following guidelines will apply:\n\nCourses are substantially comparable to those offered at Galilee School of Theology.\n\nThe maximum number of transfer credits accepted by Galilee School of Theology is subject to the limit set forth by the California Regulatory Agency, in compliance with the current education code.\n\n6. Transfer Credit Evaluation\n\nCredits earned at other institutions will be evaluated using the following criteria:\n\nTranscript copies must be forwarded to the Office of Admissions for evaluation.\n\nOnly those courses that are substantially comparable to Galilee School of Theology courses will be considered for evaluation.\n\nCourses under consideration must have a grade of “C” or higher.\n\nGraduate credits earned at other recognized or accredited institutions may be acceptable for transfer to GST. A student desiring to transfer credits from another educational institution and be admitted to a degree program at Galilee School of Theology must submit official transcripts of all previous college and/or graduate records. The Admissions Committee will evaluate all transcripts on a case-by-case basis prior to their decision of any and all transfer credits for each program is listed below. As a policy GST will consider one-half of all credits eligible for transfer once reviewed from an accredited institution.\n\nProgram Maximum Transfer Credits\n\nMaster of Sacred Theology 36 quarter hours\n\nMaster of Divinity 54 quarter hours\n\nDoctor of Theology 36 quarter hours\n\nApplicable graduate courses and credits taken with a grade of C or better are transferable. Transfer credit must be applied against each degree’s course requirements to ensure that the student meets the intent of the program objectives. The Admissions Committee reserves the right to evaluate all non accredited institutions regarding their academic standards and educational viability to determine if limited transfer credit is allowable. Grades and grade point averages earned at another institution do not transfer. The credits may apply toward graduation, but the previous grade point averages are not used in calculating the academic average required for graduation at GST.\n\nNotice Concerning Transferability of Credits and Credentials Earned at GST:\n\nCredits and Credentials earned in the Master of Divinity, Master of Sacred Theology, Doctor of Ministry and Doctor of Theology Programs at GST will in most cases not be transferable to any other college or university. The transferability of credits you earn at GST is at the complete discretion of an institution to which you may seek to transfer. Acceptance of the degree you earn at GST is also at the complete discretion of the institution to which you may seek to transfer.\n\nIf the credits and degree that you earn at GTST are not accepted at the institution to which you seek to transfer, you may be required to repeat some or all of your course work at the institution. For this reason you should make certain that your attendance at GST will meet your educational goals. This may include contacting an institution to which you may seek to transfer attending GST to determine if your credits and degree will transfer.\n\nGalilee School of Theology makes no representation whatsoever concerning the transferability of any credits to any institution.\n\nExperiential Credit is not given nor evaluated at this institution.\n\n7. Transcripts\n\nGalilee School of Theology will provide a transcript of the student’s academic record upon written request by the student. Transcripts issued to the student are marked “Issued to Student.” Students are allowed one transcript at no charge. There is a $5.00 fee for each additional transcript. An official copy will be mailed to the appropriate person and/or institution. An unofficial copy can be send and given directly to a student, with the word “unofficial” stamped on the transcript. Transcripts will be denied if the student has an outstanding balance against her/his account, or if any records are on hold, or there is missing documentation. The school keeps academic transcripts for a period of 50 years.\n\n8. Scholarship and Grant Policies\n\nSCHOLARSHIP and GRANT FOUNDATION\n\nThe School Foundation awards scholarships and grants to students in good standing. To qualify for this award, students must be enrolled on a full-time basis. School officials, directors and/or members of their immediate families are not eligible for an award. The student must submit a completed application and be enrolled at GST.\n\nAWARD DETERMINATION PROCESS\n\nA committee appointed by the GST Board of Advisors (the Board) determines awards annually based on some or all of the following criteria in no order of priority:\n\nAcademic achievement, awards and honors\n\nFinancial need\n\nLeadership experiences\n\nAchievements in Music\n\nCommunity Involvement\n\nCareer goals and objectives\n\nThe decisions of the committee are final upon approval by the Board and there is no process of appeal. The deliberations of the committee are considered personal and confidential because of the nature of the material submitted in the application. Board members are not allowed to share information about an applicant or the Board’s deliberations and decisions other than that expressly granted by the applicant in writing.\n\nAPPLYING FOR AN AWARD\n\nAward application forms are available from GST no later than October 1st each year.\n\nTo qualify for consideration, an applicant must complete and sign an application and send it to the address on the application by the date indicated. All required supporting documentation for an application, such as a personal photograph and an official transcript, must also be sent by the date indicated on the application. The date sent is the postmark date, facsimile receipt date or electronic mail date stamp. All application materials submitted are the property of GST and will not be returned to the applicant or released to other parties internal or external to GST.\n\nAll applicants are given equal consideration based on the applications submitted for each specific academic year. Previous award recipients may apply for consideration every year but they receive no priority over applicants who have not previously received an award.\n\nTYPES OF AWARDS\n\nThe SCHOLARSHIP for ACADEMIC EXCELLENCE – This scholarship is awarded to students who demonstrate academic excellence and financial need and who provide leadership and service to their community. Award amounts rang from one-thousand dollars to as much as four-thousand dollars.\n\nThe GST ADVISORY BOARD SCHOLARSHIP –This award supports theological and educational pursuits. Each award given to a student is in the amount of one-thousand five-hundred dollars per academic year, but it can be more based on available funds.\n\nFUNDING OF AWARDS – The GST Advisory Board establishes the amount of money available for awards annually based on earnings on investments and other funds available at the discretion of the Board. The Scholarship Committee Chairman, with advice from the School President, is responsible for submitting a motion to the Board for funding of awards. Funding is approved no later than December, so the Scholarship Committee can determine the number and size of the awards for each academic year.\n\nANNOUNCEMENT OF AWARDS –The Board determines the award recipients and amounts during the month of November. The recipients are notified in writing in early December. Applicants who do not receive an award are notified at the same time. A list of awards with recipient names, and size of award is provided to all the members of the Advisory Board, concurrent with the notification to award recipients.\n\nPublic announcement of awards is made as soon as possible after notification is sent to the recipients. The size of the awards is not revealed publicly. The GST website and other such publications are the primary means for public announcement. Each recipient’s name, hometown and major are typically published with a photograph of the recipient. A copy of the award announcement letter is sent to the recipients, with a cover letter from the Board.\n\nDECLINED OR RETURNED AWARDS –Should an award be declined or returned, the Board may apply that award to another applicant if done before December 15 of the award year. Declined and returned awards are not available for distribution after this date and will be returned to the scholarship fund.\n\nMETHOD OF AWARD PAYMENT – Awards are paid directly to GST. Award funds are not paid directly to a student except by the consent of the Board. Award payments are applied only to tuition, fees, books, supplies, equipment and other costs eligible under Internal Revenue Code section 117 and other applicable regulations. Funds are issued by check after the award recipient is enrolled in school, and the recipient returns a signed Information Request Form to GST.\n\nMID-YEAR PROGRESS REPORT – Each recipient is expected to provide a progress report to the Board during the second term of the academic year. This report includes a copy of the grade report from the first term, a copy of the student’s class schedule for the second term and an indication of any change in the student’s enrollment status. A request for this progress report is sent to the student in the month of January.\n\n**9. Tuition and Fee\n\n*10. Initial Forms",
+      "source": "https://gstla.com/admissions/",
+      "visible": true
+    },
+    {
+      "id": "admissions/application-procedures",
+      "title": "Application Procedures",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nADMISSIONS\n\n1. General Admissions Policy\n\nPotential applicants are to contact the admission office at Galilee School of Theology by visiting the institution and meeting with an Admissions Representative. The representative will give a tour of the campus, provide detailed information on the institution’s programs and policies, discuss the applicant’s qualifications, and assist him/her in determining the best way to meet his/her career objectives. The applicant will also meet with a Financial Services representative to discuss tuition. If an inquiry is made by phone, the Admissions Representative will provide brief information about the programs, and invite the applicant to visit the school.\n\n1.1 International Student Admissions\n\nGST is authorized under Federal Law to enroll non-Immigrant alien students and to issue I-20. All international students who apply for the I-20 must have proof of financial stability in order to enroll at GST.\n\nInternational students can apply through the Admissions Office for all necessary paperwork or on-line at the school’s web site: www.gstla.com.\n\nIn order to study at GST a foreign student must first obtain a student visa from their local U.S. Embassy or Consulate. In order to obtain a student visa, the student must first register at GST and provide the school with a completed I-20 Application, $150 non-refundable Application Fee, and proof of financial support. Upon receiving the required documents, GST will issue you a completed I-20 with an Acceptance Letter. You must then take the I-20 and SEVIS I-901 fee receipt to your local embassy or consulate with your supporting financial documents.\n\nBefore a U.S. Consul or Embassy will grant you a student visa, you must prove that you will have sufficient funds to meet all your expenses while studying the U.S. Unless you show written evidence of having financial support for the entire time needed to complete your program, you will not be granted a student visa.\n\nAs of October 7, 2008 U.S. Immigration and Customs Enforcement and SEVIS have changed the policy for F-1 Visas, requiring a fee of $200 (SEVIS Form I-901 fee). You can pay at https://www.fmjfee.com/index.html This payment will have to be made before you attend your interview with the U.S. Consulate.\n\nFor more information on student visas, please visit the U.S. Department of State website: http://travel.state.gov/visa/temp/types/types_1268.html\n\nPlease feel free to contact our admissions office for further questions.\n\nTo complete the Form I-901, you need one of the following documents:\n\nThe most recent Form I-20, Certificate of Eligibility of Nonimmigrant Student Status, issued by Student and Exchange Visitor Program (SEVP)-approved school you plan to attend.\n\nOr\n\nThe most recent Form DS-2019, Certificate of Eligibility for Exchange Visitor (J-1) Status, issued by the exchange visitor program you plan to participate in.\n\n2. General Standards\n\nApplicants are evaluated on the basis of academic abilities, personal and professional goals, character, and Christian commitment.\n\n3. Application Process\n\nFor Theology (Graduate) Programs\n\nA completed and signed Application for Admission Form\n\nEnrollment Agreement\n\nCopy of College level and Master level (if applicable) official transcripts\n\nAn Essay (Personal and Religious Background with Vision Statement)\n\nCollege level transcript which indicates Bachelor degree is granted.\n\nMaster level (if applicable) official transcript indicates degree is granted.\n\nDeclaration of Financial Support\n\nNon-refundable Application Fee $150.00\n\nInternational Applicants\n\nIf you are a Permanent Resident of the United States, you must submit a copy of your Permanent Resident Card (Green Card) to the Office of Admissions. No Declaration of Financial Support is required.\n\n4. English Proficiency Requirements\n\nApplicants for Theology Programs are required to demonstrate English Proficiency.\n\nIf English is not the student’s native language, the student may be required to take the Test of English as a Foreign Language (TOEFL). The following scores are required for non-native English speakers applying to Theology programs at Galilee School of Theology: TOEFL(IBT) 92.\n\n5. Transfer To and From Other Institutions\n\nApplicants who have attended theological seminaries in the United States or abroad may be given credit for the courses that are comparable to the courses offered at Galilee School of Theology, provided that the grades received are “C” or higher, and have been earned at institutions approved by the appropriate regulatory or accrediting agency recognized by the U.S. Department of Education. In awarding transfer credits, the following guidelines will apply:\n\nCourses are substantially comparable to those offered at Galilee School of Theology.\n\nThe maximum number of transfer credits accepted by Galilee School of Theology is subject to the limit set forth by the California Regulatory Agency, in compliance with the current education code.\n\n6. Transfer Credit Evaluation\n\nCredits earned at other institutions will be evaluated using the following criteria:\n\nTranscript copies must be forwarded to the Office of Admissions for evaluation.\n\nOnly those courses that are substantially comparable to Galilee School of Theology courses will be considered for evaluation.\n\nCourses under consideration must have a grade of “C” or higher.\n\nNotice Concerning Transferability of Credits and Credentials Earned at GST:\n\nCredits and Credentials earned in the Master of Divinity, Master of Sacred Theology, Doctor of Ministry, Doctor of Sacred Theology Programs, and in the Intensive English Program at GST will in most cases not be transferable to any other college or university. The transferability of credits you earn at GST is at the complete discretion of an institution to which you may seek to transfer. Acceptance of the degree you earn at GST is also at the complete discretion of the institution to which you may seek to transfer.\n\n7. Transcripts\n\nGalilee School of Theology will provide a transcript of the student’s academic record upon written request by the student. Transcripts issued to the student are marked “Issued to Student.” Students are allowed one transcript at no charge. There is a $5.00 fee for each additional transcript. An official copy will be mailed to the appropriate person and/or institution. An unofficial copy can be send and given directly to a student, with the word “unofficial” stamped on the transcript. Transcripts will be denied if the student has an outstanding balance against her/his account, or if any records are on hold, or there is missing documentation. The school keeps academic transcripts for a period of 50 years.",
+      "source": "https://gstla.com/admissions/application-procedures/",
+      "visible": true
+    },
+    {
+      "id": "admissions/admission-process",
+      "title": "Admission Process",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nAdmission Process of GST\n\nStep 1\n\nStudent visits to School.\n\nThe GST gives admission document items to student.\n\n*GST’s Campus Tour and Explanation School Policy\n\n*Submission Application\n\nStep 2\n\nStudent prepares admission documents and submit it to the GST.\n\nStep 3\n\nReview of submitted all admission documents.\n\nGST admission committee\n\nStep 4\n\nGST gives Acceptance Letter and Transfer in form to student.\n\nStep 5\n\nStudent gives in a copy Acceptance Letter\n\nand original Transfer in form (GST’s) to current school.\n\nSubmit to current school after student fills out Section I on the Transfer in form.\n\nStep 6\n\nStudent returns original Transfer in Form(GST’s) to GST.\n\nCurrent school officer signed\n\nTransfer in form(GST’s)\n\nStep 7\n\nNotice Registration\n\nStep 8\n\nEnrollment Agreement and pay Tuition\n\nPayment Method:\n\nCash or Check, Card (VISA, Master)",
+      "source": "https://gstla.com/admissions/admission-process/",
+      "visible": true
+    },
+    {
+      "id": "admissions/international-student",
+      "title": "International Student",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nInternational Admission Policy\n\nGST is authorized under Federal Law to enroll non-Immigrant alien students. All international students who apply for the I-20 must have proof of financial stability in order to enroll at GST. International students can apply through the Admissions Office for all necessary paperwork or on-line at the school’s web site: www.gstla.com In order to study at GST a foreign student must first obtain a student visa from their local U.S. Embassy or Consulate. In order to obtain a student visa, the student must first register at GST and provide the school with a completed I-20 Application, $150 non-refundable Registration Fee, and proof of financial support. Upon receiving the required documents, GST will issue you a completed I-20 with an Acceptance Letter. You must then take the I-20 and SEVIS I-901 fee receipt to your local embassy or consulate with your supporting financial documents. Before a U.S. Consul or Embassy will grant you a student visa, you must prove that you will have sufficient funds to meet all your expenses while studying the U.S. Unless you show written evidence of having financial support for the entire time needed to complete your program, you will not be granted a student visa. As of October 7, 2008 U.S. Immigration and Customs Enforcement and SEVIS have changed the policy for F-1 Visas, requiring a fee of $200 (SEVIS Form I-901 fee). You can pay at https://www.fmjfee.com/index.jhtml. This payment will have to be made before you attend your interview with the U.S. Consulate. For more information on student visas, please visit the U.S. Department of State website: http://travel.state.gov/visa/temp/types/types_1268.html\n\nPlease feel free to contact our admissions office for further questions.\n\nTo complete the Form I-901, you need one of the following documents:\n\nThe most recent Form I-20, Certificate of Eligibility of Nonimmigrant Student Status, issued by Student and Exchange Visitor Program (SEVP)-approved school you plan to attend.\n\nOr\n\nThe most recent Form DS-2019, Certificate of Eligibility for Exchange Visitor (J-1) Status, issued by the exchange visitor program you plan to participate in.\n\nEnglish Proficiency Requirements\n\nApplicants for Graduate (Theology) Programs are required to demonstrate English Proficiency. If English is not the student’s native language, the student may be required to take the Test of English as a Foreign Language (TOEFL). The following scores are required for non-native English speakers applying to Theology programs at Galilee School of Theology: TOEFL(IBT) 92.\n\nIf a Graduate program applicant recently earned a Bachelor’s or Master’s degree from a recognized institution where English was the language of instruction, he or she may submit a written request to the Admissions Committee explaining why he or she should be excused from taking the TOEFL.\n\nThe school reserves the right to require English testing and/or support classes if your application materials and interviews indicate that your level of English proficiency may not be sufficient for theological studies. In addition, faculty at Galilee School of Theology may require students to take English support classes if students appear to be having difficulty in their studies. This is for your benefit. Your ability to communicate in English will be important for success in your studies at Galilee School of Theology.\n\n*Language requirement waivers\n\nThe English language requirement may be waived if the applicant is a native of or studied in full-time status for at Least one academic year within the last five years in U.S., the United Kingdom, Australia, Ireland , New Zealand, Canada.",
+      "source": "https://gstla.com/admissions/international-student/",
+      "visible": true
+    },
+    {
+      "id": "admissions/transfer-students",
+      "title": "Transfer Students",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nTransfer of Credits\n\nApplicants who have attended theological seminaries in the United States or abroad may be given credit for the courses that are comparable to the courses offered at Galilee School of Theology, provided that the grades received are “C” or higher, and have been earned at institutions approved by the appropriate regulatory or accrediting agency recognized by the U.S. Department of Education. In awarding transfer credits, the following guidelines will apply:\n\n▸Courses are substantially comparable to those offered at Galilee School of Theology.\n\n▸The maximum number of transfer credits accepted by Galilee School of Theology is subject to the limit set forth by the California Regulatory Agency, in compliance with the current education code.\n\nTransfer Credit Evaluation\n\nCredits earned at other institutions will be evaluated using the following criteria:\n\nTranscript copies must be forwarded to the Office of Admissions for evaluation.\n\nOnly those courses that are substantially comparable to Galilee School of Theology courses will be considered for evaluation.\n\nCourses under consideration must have a grade of “C” or higher.\n\nGraduate credits earned at other recognized or accredited institutions may be acceptable for transfer to GST. A student desiring to transfer credits from another educational institution and be admitted to a degree program at Galilee School of Theology must submit official transcripts of all previous college and/or graduate records. The Admissions Committee will evaluate all transcripts on a case-by-case basis prior to their decision of any and all transfer credits for each program is listed below:\n\nProgram\n\nMaster of Sacred Theology\n\nMaster of Divinity\n\nDoctor of Sacred Theology\n\nMaximum Transfer Credits\n\n36 quarter hours\n\n54 quarter hours\n\n36 quarter hours\n\nApplicable graduate courses and credits taken with a grade of C or better are transferable. Transfer credit must be applied against each degree’s course requirements to ensure that the student meets the intent of the program objectives.\n\nThe Admissions Committee reserves the right to evaluate all non-accredited institutions regarding their academic standards and educational viability to determine if limited transfer credit is allowable. Grades and grade point averages earned at another institution do not transfer. The credits may apply toward graduation, but the previous grade point averages are not used in calculating the academic average required for graduation at GST.",
+      "source": "https://gstla.com/admissions/transfer-students/",
+      "visible": true
+    },
+    {
+      "id": "admissions/admission-documents",
+      "title": "Admission Documents",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nRequired Documents for Admission\n\nApplication for Admission Form (A completed and signed)\n\nEnrollment Agreement\n\nOfficial Transcripts;\n\nCopy of College level and Master level or\n\nCollege level transcript which indicates Bachelor degree is granted.\n\nMaster level (if applicable) indicates degree is granted.\n\nRegistration Fee $150.00 (Non-refundable)\n\nPermanent Resident Card Copy or State I.D\n\nInternational Student (F1 Transfer)\n\nIf you are currently on F1 status with an I-20 from another school, you can transfer to Galilee School of Theology and maintain your F1 status.\n\nOnce we receive your application, we will need a few days to process and review the application.\n\nIf we decide that you are accepted, you will receive a Letter of Acceptance from Galilee School of Theology.\n\nIf you are already on F1 status and want to transfer to Galilee School of Theology from another U.S. university,\n\nplease submit the following items:\n\nApplication for Admission (GST’ Forms)\n\nTransfer-In Form (GST’ Forms)\n\nA Copy of Passport\n\nA Copy of I-94\n\nA Copy of VISA\n\nA Copy of I-20 for Your Current School\n\nBank Balance Evidence (In English)\n\n– Theology all Program: $ 27,000 or greater\n\nDeclaration of Financial Support (GST’ Form)\n\nA Copy of Diploma (In English)\n\nAn Official Transcript (In English)\n\nRegistration Fees ( Include other Fees) : $ 150 (Only one time)",
+      "source": "https://gstla.com/admissions/admission-documents/",
+      "visible": true
+    },
+    {
+      "id": "online-lectures",
+      "title": "Online Lectures",
+      "body": "In what sense? On what ground? For what/whom?\n\n“Meet the Galilean Jesus,”\n\nDISTANCE LEARNING PROGRAM, GALILEE SCHOOL of THEOLOGY\n\nThe Distance Learning Program extends access to the Vision of the Galilean Jesus, which is the foundation and goal of the School, beyond campus, community, and national boundaries. We provide support to faculty and students around the world, promoting best practices in distance education and creating a virtual community designed to nurture learning.\n\nDistance Degrees at Galilee School of Theology\n\nM.Div., Th.D., STM, and D.Min., all the theology programs are available via Distance Learning Program, although they are not eligible for F-1 visa.\n\nGalilee School of Theology offers two types of Distance Learning Program: “Interactive Distance & Online” and “Individualized Self-paced Online.”\n\n“Interactive Distance & Online”\n\nThese programs are comprised of courses offered at “Distance Campus” with “Group Study” and via the interactive online format. All courses have specific start and end dates.\n\n“Individualized Self-Paced Online”\n\nThese programs are comprised of programs offered via the self-paced online course format. Individual courses can be started at any time and must be completed within 4 months.\n\nFor more detailed information\n\nemail to [email protected]",
+      "source": "https://gstla.com/online-lectures/",
+      "visible": true
+    },
+    {
+      "id": "contact-us",
+      "title": "Contact Us",
+      "body": "Contact Information\n\nGround Campus:\n\n255 S. Hill St, # 401 Los Angeles, CA 90012\n\nMain office: Phone (213) 746-1004, Fax (213) 746-5004\n\nEmail: [email protected]\n\nTell us a little bit about yourself...\n\nWhat would you like to share with us?\n\nΔ\n\ndocument.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() );",
+      "source": "https://gstla.com/contact-us/",
+      "visible": true
+    },
+    {
+      "id": "news",
+      "title": "News",
+      "body": "at sene? On what ground? For what/whom?\n\net the Galilean Jesus,”\n\nNews\n\nCome to Jesus [주님께 오셔요]\n\nBy tofaz23\n\n/ December 26, 2021\n\n전도하다 보면, \"가면 뭘 줘요? 한다. 대답이 궁할 때가 많다. 기독교가 마치, 예수라는 이름의 신께 무한-허망한 기대로 다가서는 욕망의 전차들의...\n\nRead More\n\nNews\n\n온라인 신학교육, 희망 있더라\n\nBy tofaz23\n\n/ December 26, 2021\n\n놀라운 보고가 있네요. 미국에서, 목회자가 잡지 하나만 구독할 경우, Christian Century를 서슴치 않고 권합니다. 그 잡지 3.20일자에 <온라인 신학교육, 탁월한...\n\nRead More\n\nNews\n\n2013년, 봄, 부활절을 맞아,\n\nBy tofaz23\n\n/ December 26, 2021\n\n갈릴리신학대학원 Interactive Distance Learning [원격학습] 과정의 모든 과목들을 처음 2~3과목을, 강의-요목과 함께, 개방합니다. 자유롭게 청강하시고, 계속 공부-학점 이수를 희망하는 이들은...\n\nRead More\n\nNews\n\n2018 Class _ Commencement Service\n\nBy tofaz23\n\n/ June 16, 2018\n\non June 18, 2018 at the School Chapel We praised the Galilean Jesus and celebrated the 2018 class graduation!\n\nRead More\n\nNews\n\n요한복음_토요강좌 주교재\n\nBy tofaz23\n\n/ September 10, 2017\n\n꼭 각자 프린트해 오셔요. 토요일 9시부터 강의 시작임다. 특히 <성경-해방> 에 집중합니다. gst예수해방10__ gst성경해방6.12__\n\nRead More\n\n1\n\n2\n\n3\n\nNext »",
+      "source": "https://gstla.com/news/",
+      "visible": true
+    }
+  ],
+  "terms": [
+    {
+      "id": "Fall Quarter 2026",
+      "label": "Fall Quarter 2026",
+      "range": "Sep. 1-Nov. 13"
+    },
+    {
+      "id": "Winter Quarter 2027",
+      "label": "Winter Quarter 2027",
+      "range": "Nov. 30-Feb. 19, 2027"
+    },
+    {
+      "id": "Spring Quarter 2027",
+      "label": "Spring Quarter 2027",
+      "range": "March 1 – May 15"
+    },
+    {
+      "id": "Summer Quarter 2027",
+      "label": "Summer Quarter 2027",
+      "range": "June 1 – Aug. 6"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://gstla.com/about-gst/",
+      "title": "About GST",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/about-gst/welcome-from-the-president/",
+      "title": "President’s Greetings",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/about-gst/why-gst/",
+      "title": "Why GST",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/about-gst/faculty-staff/",
+      "title": "Faculty & Staff",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/academics/program/",
+      "title": "Program",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/academics/tuition-fee/",
+      "title": "Tuition & Fee",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/academics/maintain-status-f1/",
+      "title": "Maintain Status F1",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/academics/financial-aids/",
+      "title": "Financial Aids",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/academics/scholarship-and-grant-policies/",
+      "title": "Scholarship and Grant Policies",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/academics/academics-calendar/",
+      "title": "Academics Calendar",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/academics/course-schedule/",
+      "title": "Course Schedule",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/academics/school-important-date/",
+      "title": "School Important Date",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/admissions/",
+      "title": "Admissions",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/admissions/application-procedures/",
+      "title": "Application Procedures",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/admissions/admission-process/",
+      "title": "Admission Process",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/admissions/international-student/",
+      "title": "International Student",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/admissions/transfer-students/",
+      "title": "Transfer Students",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/admissions/admission-documents/",
+      "title": "Admission Documents",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/online-lectures/",
+      "title": "Online Lectures",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/contact-us/",
+      "title": "Contact Us",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    },
+    {
+      "url": "https://gstla.com/news/",
+      "title": "News",
+      "importedAt": "2026-11-28T10:22:50.362222+00:00"
+    }
+  ]
+}
